@@ -1,0 +1,13 @@
+/home/colaco/Documents/Programming/alura/java/screenmatch-sem-web/src/main/java/br/com/alura/screenmatch/ScreenmatchApplication.java
+/home/colaco/Documents/Programming/alura/java/screenmatch-sem-web/src/main/java/br/com/alura/screenmatch/model/Categoria.java
+/home/colaco/Documents/Programming/alura/java/screenmatch-sem-web/src/main/java/br/com/alura/screenmatch/model/DadosEpisodio.java
+/home/colaco/Documents/Programming/alura/java/screenmatch-sem-web/src/main/java/br/com/alura/screenmatch/model/DadosSerie.java
+/home/colaco/Documents/Programming/alura/java/screenmatch-sem-web/src/main/java/br/com/alura/screenmatch/model/DadosTemporada.java
+/home/colaco/Documents/Programming/alura/java/screenmatch-sem-web/src/main/java/br/com/alura/screenmatch/model/Episodio.java
+/home/colaco/Documents/Programming/alura/java/screenmatch-sem-web/src/main/java/br/com/alura/screenmatch/model/Serie.java
+/home/colaco/Documents/Programming/alura/java/screenmatch-sem-web/src/main/java/br/com/alura/screenmatch/principal/Principal.java
+/home/colaco/Documents/Programming/alura/java/screenmatch-sem-web/src/main/java/br/com/alura/screenmatch/repository/SerieRepository.java
+/home/colaco/Documents/Programming/alura/java/screenmatch-sem-web/src/main/java/br/com/alura/screenmatch/service/ConsultaGemini.java
+/home/colaco/Documents/Programming/alura/java/screenmatch-sem-web/src/main/java/br/com/alura/screenmatch/service/ConsumoApi.java
+/home/colaco/Documents/Programming/alura/java/screenmatch-sem-web/src/main/java/br/com/alura/screenmatch/service/ConverteDados.java
+/home/colaco/Documents/Programming/alura/java/screenmatch-sem-web/src/main/java/br/com/alura/screenmatch/service/IConverteDados.java
